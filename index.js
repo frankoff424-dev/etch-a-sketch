@@ -25,7 +25,11 @@ function createGrid(gridSize) {
             div.style.height = `${(640 / gridSize)}px`;
 
             div.addEventListener("mouseenter", function () {
-                div.style.backgroundColor = "lightblue"
+                function randomColor() {
+                    return Math.floor(Math.random() * 150)
+                }
+                const newColor = `rgb(${randomColor()}, ${randomColor()}, ${randomColor()})`;
+                div.style.backgroundColor = `${newColor}`
             })
         }
     }
@@ -33,3 +37,7 @@ function createGrid(gridSize) {
 
 }
 createGrid(16)
+
+// color: rgb(148, 152, 156);
+
+//btn.style.backgroundColor = `${newColor}`
